@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="color-scheme" content="light">
+  <meta name="supported-color-schemes" content="light">
+  <title>3 days to go — bring your Vietnam questions!</title>
+  <!--
+SUBJECT: 3 days to go — bring your Vietnam questions!
+PREHEADER: Three days until we meet. Bring your questions.
+SENDER: Joy Marie
+SESSION: Wednesday, March 3, 2027 at 7:00 AM (Vietnam time)
+SEND DATE (Vietnam): Sunday, February 28, 2027 at 7:00 AM
+SEND DATE (US Pacific): Saturday, February 27, 2027, 4:00 PM PST
+SEND DATE (US Eastern): Saturday, February 27, 2027, 7:00 PM EST
+SEND: 3 days before the registered webinar
+Paste this complete HTML into the GoHighLevel email code editor.
+The CTA opens the Zoom registration page, not a direct meeting link. Recipients should use the personalized join link from their Zoom confirmation.
+-->
+  <style>
+    .vn-mail-root,
+    .vn-mail-root table,
+    .vn-mail-root td,
+    .vn-mail-root div,
+    .vn-mail-root p,
+    .vn-mail-root h1,
+    .vn-mail-root h2,
+    .vn-mail-root a {
+      box-sizing: border-box;
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      word-wrap: break-word;
+      word-break: break-word;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%
+    }
+
+    .vn-mail-root table {
+      border-collapse: collapse;
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt
+    }
+
+    .vn-mail-root img {
+      border: 0;
+      outline: none;
+      text-decoration: none;
+      display: block;
+      height: auto;
+      max-width: 100%
+    }
+
+    .vn-mail-root a[x-apple-data-detectors] {
+      color: inherit !important;
+      text-decoration: none !important
+    }
+
+    .vn-mail-root .vn-email {
+      width: 100% !important;
+      max-width: 620px !important;
+      min-width: 0 !important;
+      table-layout: fixed !important;
+      margin: 0 auto !important
+    }
+
+    .vn-mail-root .vn-hero-stage {
+      width: 100% !important;
+      max-width: 100% !important;
+      min-width: 0 !important
+    }
+
+    .vn-mail-root .vn-hero-title {
+      font-size: 42px;
+      line-height: .96
+    }
+
+    .vn-mail-root .vn-deep-photo {
+      display: none
+    }
+
+    @supports (aspect-ratio:10 / 11) and (container-type:inline-size) {
+      .vn-mail-root .vn-hero-stage {
+        display: flex !important;
+        flex-direction: column !important;
+        aspect-ratio: 10 / 11 !important;
+        height: auto !important;
+        container-type: inline-size;
+        background-size: 100% auto !important
+      }
+
+      .vn-mail-root .vn-photo-spacer {
+        flex: 1 1 auto !important;
+        padding-bottom: 0 !important;
+        min-height: 0 !important;
+        height: 0 !important
+      }
+
+      .vn-mail-root .vn-hero-title {
+        font-size: clamp(26px, 15.2cqw, 96px) !important;
+        letter-spacing: clamp(-4px, -.6cqw, -1px) !important
+      }
+
+      .vn-mail-root .vn-kicker {
+        font-size: clamp(9px, 2.4cqw, 15px) !important;
+        letter-spacing: clamp(1.2px, .62cqw, 4px) !important
+      }
+
+      .vn-mail-root .vn-body {
+        padding: clamp(16px, 4.6cqw, 29px) clamp(14px, 5.4cqw, 34px) clamp(18px, 3.9cqw, 24px) !important
+      }
+    }
+
+    @keyframes vn-fly {
+      0% {
+        left: 3%;
+        opacity: 0
+      }
+
+      8% {
+        opacity: 1
+      }
+
+      50% {
+        left: 50%;
+        opacity: 1
+      }
+
+      92% {
+        opacity: 1
+      }
+
+      100% {
+        left: 97%;
+        opacity: 0
+      }
+    }
+
+    @keyframes vn-sway {
+
+      0%,
+      100% {
+        transform: rotate(-7deg)
+      }
+
+      50% {
+        transform: rotate(7deg)
+      }
+    }
+
+    @keyframes vn-cta {
+
+      0%,
+      100% {
+        box-shadow: 0 2px 8px #b8893240
+      }
+
+      50% {
+        box-shadow: 0 2px 14px #d7a83965
+      }
+    }
+
+    .vn-mail-root .vn-plane {
+      animation: vn-fly 7s linear infinite
+    }
+
+    .vn-mail-root .vn-lantern {
+      animation: vn-sway 4.4s ease-in-out infinite;
+      transform-origin: top center
+    }
+
+    .vn-mail-root .vn-lantern.second {
+      animation-delay: -1.6s;
+      animation-duration: 5.2s
+    }
+
+    .vn-mail-root .vn-cta {
+      animation: vn-cta 4.5s ease-in-out infinite;
+      transition: background-color .2s
+    }
+
+    .vn-mail-root .vn-cta:hover {
+      background-color: #8d181f !important
+    }
+
+    @media only screen and (max-width:640px) {
+      .vn-mail-root .vn-email {
+        border-radius: 0 !important
+      }
+
+      .vn-mail-root .vn-body {
+        padding: 24px 20px !important
+      }
+
+      .vn-mail-root .vn-main-title {
+        font-size: 35px !important
+      }
+
+      .vn-mail-root .vn-route {
+        padding: 0 18px 13px !important
+      }
+    }
+
+    @media only screen and (max-width:360px) {
+      .vn-mail-root .vn-body {
+        padding: 20px 14px !important
+      }
+
+      .vn-mail-root .vn-main-title {
+        font-size: 30px !important
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      .vn-mail-root .vn-plane,
+      .vn-mail-root .vn-lantern,
+      .vn-mail-root .vn-cta {
+        animation: none !important;
+        transition: none !important
+      }
+
+      .vn-mail-root .vn-plane {
+        left: 50% !important;
+        opacity: 1 !important
+      }
+    }
+  </style>
+<!-- outlook-fixes-applied --></head>
+
+<body style="margin:0;padding:0;background-color:#f2eade;color:#4c2424;font-family:Arial,Helvetica,sans-serif;">
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;mso-hide:all;">Three
+    days until we meet. Bring your questions.&nbsp;&zwnj;&nbsp;&zwnj;</div>
+  <table class="vn-mail-root" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0"
+    bgcolor="#f2eade"
+    style="width:100%!important;max-width:100%!important;min-width:0!important;table-layout:fixed;box-sizing:border-box;margin:0;padding:0;background:#f2eade;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;">
+    <tr>
+      <td class="vn-wrap" align="center"
+        style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;padding:0;width:100%;max-width:100%;min-width:0;box-sizing:border-box;">
+
+        <table role="presentation" class="vn-email" align="center" width="100%" cellspacing="0" cellpadding="0"
+          border="0" bgcolor="#fffbf3"
+          style="width:100%!important;max-width:620px!important;min-width:0!important;table-layout:fixed;box-sizing:border-box;background:#fffbf3;border-radius:12px;margin:0 auto!important;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;">
+          <!-- RESPONSIVE POSTER: normal-flow typography, container-relative sizing, and static Outlook fallback -->
+          <tr>
+            <td align="center" bgcolor="#70323a"
+              background="https://files.leadconnectorhq.com/file/6b2c84960d9ed86d4be9494e/c7123c5d9f3dda5b02c2d6189c6e994a.jpg"
+              style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;padding:0;width:100%;max-width:100%;min-width:0;box-sizing:border-box;background-color:#70323a;background-image:url('https://files.leadconnectorhq.com/file/6b2c84960d9ed86d4be9494e/c7123c5d9f3dda5b02c2d6189c6e994a.jpg');background-position:center 31%;background-size:cover;">
+              <!--[if mso]>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:620px;table-layout:fixed;"><tr><td style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;"><img src="https://files.leadconnectorhq.com/file/6b2c84960d9ed86d4be9494e/c7123c5d9f3dda5b02c2d6189c6e994a.jpg" width="100%" alt="Dragon Bridge · Da Nang" style="display:block;width:100%;max-width:620px;height:auto;"></td></tr><tr><td bgcolor="#f9d166" style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;padding:20px;text-align:center;font:bold 27px Arial,sans-serif;color:#752025;">What If You Moved to Vietnam?</td></tr></table>
+<![endif]-->
+              <!--[if !mso]><!-->
+              <div class="vn-hero-stage"
+                style="display:block;position:relative;width:100%;max-width:100%;min-width:0;box-sizing:border-box;overflow:hidden;background-color:#70323a;background-image:linear-gradient(180deg,rgba(32,18,23,.70) 0%,rgba(50,23,30,.44) 26%,rgba(35,19,22,.20) 47%,transparent 65%),url('https://files.leadconnectorhq.com/file/6b2c84960d9ed86d4be9494e/c7123c5d9f3dda5b02c2d6189c6e994a.jpg');background-repeat:no-repeat;background-position:center 31%;background-size:cover;text-align:center;">
+                <div style="padding:6% 2% 0;text-align:center;">
+                  <span style="display:inline-block;background-color:#b7212c;border:1px solid #f4ce66;padding:4px 6px;border-radius:50%;font:15px/1 Arial,sans-serif;color:#ffd85e;" aria-hidden="true">★</span>
+                </div>
+                <div style="padding:9.6% 2% 0;text-align:center;position:relative;z-index:1;">
+                  <p class="vn-kicker"
+                    style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:0 0 8px;color:#ffe8a3;font:700 11px/1.25 Arial,sans-serif;letter-spacing:1.7px;text-transform:uppercase;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;">
+                    What if you moved to</p>
+                  <h1 class="vn-hero-title"
+                    style="margin:0;font:900 42px/.96 Arial,Helvetica,sans-serif;letter-spacing:-2px;color:#fff6e4;text-shadow:0 3px 12px #39161e90;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;">
+                    VIETNAM?</h1>
+                </div>
+                <div class="vn-photo-spacer" aria-hidden="true"
+                  style="height:0;padding-bottom:52%;width:100%;max-width:100%;"></div>
+
+                <div
+                  style="position:relative;z-index:3;padding:18px 13px 13px;background-image:linear-gradient(transparent,rgba(40,19,16,.85));text-align:right;">
+                  <span style="font:700 10px/1.2 Arial,sans-serif;color:#fff9e8;letter-spacing:1.2px;text-transform:uppercase;">Dragon Bridge · Da Nang</span>
+                </div>
+              </div>
+              <!--<![endif]-->
+            </td>
+          </tr>
+          <!-- Brand ribbon -->
+          <tr>
+            <td align="center" bgcolor="#a51f2b"
+              style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;padding:15px 16px;background-color:#a51f2b;background-image:linear-gradient(100deg,#8d1722,#bd3034);border-top:3px solid #f0bf50;color:#fff0b7;font:700 19px/1.35 Georgia,'Times New Roman',serif;">
+              Everything you need to make the move.
+            </td>
+          </tr>
+          <!-- CONFIRMATION CONTENT -->
+          <tr>
+            <td class="vn-body" bgcolor="#fffbf3"
+              style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;padding:25px 20px 22px;background-color:#fffbf3;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"
+                style="width:100%;max-width:100%;min-width:0;box-sizing:border-box;table-layout:fixed;">
+                <tr>
+                  <td align="left" valign="top"
+                    style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;">
+                    <p
+                      style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:0 0 7px;color:#a82a30;font:700 10px/1.4 Arial,sans-serif;letter-spacing:1.8px;text-transform:uppercase;">
+                      3 days to go</p>
+                    <h2 class="vn-main-title"
+                      style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:0;color:#8e202a;font:700 34px/1.1 Georgia,'Times New Roman',serif;letter-spacing:-1.5px;">
+                      Almost <i style="font-weight:400;color:#b82c35;">there!</i></h2>
+                  </td>
+                  <td width="72" align="right" valign="top" aria-hidden="true"
+                    style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;">
+                    <table role="presentation" border="0" cellspacing="0" cellpadding="0" width="70"
+                      style="width:70px;max-width:100%;table-layout:fixed;">
+                      <tr>
+                        <td align="center" valign="top"
+                          style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;">
+                          <span class="vn-lantern" style="display:inline-block;"><span style="display:block;width:1px;height:7px;background:#b27f36;margin:0 auto;"></span><span style="display:block;width:23px;height:29px;border:1px solid #c38532;border-radius:44%;background-color:#cb303b;background-image:radial-gradient(ellipse at 30% 30%,#ffb466,#c72c38 65%,#8c1926);box-shadow:0 0 7px #d99f4855;"></span><span style="display:block;width:8px;height:8px;margin:0 auto;background:#c79030;"></span></span>
+                        </td>
+                        <td align="center" valign="top"
+                          style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;">
+                          <span class="vn-lantern second" style="display:inline-block;"><span style="display:block;width:1px;height:15px;background:#b27f36;margin:0 auto;"></span><span style="display:block;width:25px;height:31px;border:1px solid #c38532;border-radius:44%;background-color:#edbd4d;background-image:radial-gradient(ellipse at 30% 30%,#ffe6a0,#ecac35 65%,#b06b20);box-shadow:0 0 7px #d99f4855;"></span><span style="display:block;width:8px;height:9px;margin:0 auto;background:#c79030;"></span></span>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+              <p
+                style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:13px 0 19px;color:#624348;font:15px/1.65 Arial,Helvetica,sans-serif;">
+                Hi {{contact.first_name}}, we’re three days away! Think about what you’d like to know about moving to
+                Vietnam, and bring your questions for our live conversation.</p>
+              <!-- Webinar ticket -->
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#f8edcf"
+                style="width:100%;max-width:100%;min-width:0;box-sizing:border-box;table-layout:fixed;width:100%;border:1px solid #d8b35a;background:#f8edcf;border-radius:8px;">
+                <tr>
+                  <td
+                    style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;padding:13px 16px 11px;">
+                    <p
+                      style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:0;color:#9b2930;font:700 10px/1.3 Arial,sans-serif;text-transform:uppercase;letter-spacing:1.3px;">
+                      Your webinar date &amp; time</p>
+                    <p
+                      style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:7px 0 2px;color:#5f2026;font:700 17px/1.35 Arial,sans-serif;">
+                      Wednesday, March 3, 2027 at 7:00 AM (Vietnam time)</p>
+                    <p
+                      style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:0;color:#725650;font:12px/1.5 Arial,sans-serif;">
+                      Tuesday, March 2, 2027 · 4:00 PM PST / 7:00 PM EST</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td
+                    style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;border-top:1px dashed #ceaa58;padding:11px 16px 12px;">
+                    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"
+                      style="width:100%;max-width:100%;min-width:0;box-sizing:border-box;table-layout:fixed;">
+                      <tr>
+                        <td width="50%" valign="top"
+                          style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;padding-right:7px;">
+                          <p
+                            style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:0;font:700 10px/1.4 Arial,sans-serif;color:#94634b;letter-spacing:.7px;text-transform:uppercase;">
+                            Format</p>
+                          <p
+                            style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:4px 0 0;font:700 17px/1.2 Arial,sans-serif;color:#8e242c;">
+                            Live on Zoom</p>
+                        </td>
+                        <td width="50%" valign="top"
+                          style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;padding-left:13px;border-left:1px solid #dcc488;">
+                          <p
+                            style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:0;font:700 10px/1.4 Arial,sans-serif;color:#94634b;letter-spacing:.7px;text-transform:uppercase;">
+                            Admission</p>
+                          <p
+                            style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:4px 0 0;font:700 17px/1.2 Arial,sans-serif;color:#8e242c;">
+                            Free</p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+              <!-- Primary action -->
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"
+                style="width:100%;max-width:100%;min-width:0;box-sizing:border-box;table-layout:fixed;width:100%;margin-top:17px;">
+                <tr>
+                  <td class="vn-cta" align="center" bgcolor="#a51f2b"
+                    style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;background-color:#a51f2b;border-radius:6px;mso-padding-alt:15px 20px;">
+                    <a href="https://us06web.zoom.us/meeting/register/3Wujv72JSIuayUX4_SriNw" target="_blank" style="display:block;padding:15px 17px;font:700 15px/1.3 Arial,sans-serif;color:#fff7df;text-decoration:none;; mso-style-textfill-fill-color: #fff7df;"><!--[if mso]><font color="#fff7df"><![endif]-->REGISTER ON ZOOM &nbsp; →<!--[if mso]></font><![endif]--></a>
+                  </td>
+                </tr>
+              </table>
+              <p
+                style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;text-align:center;margin:11px 0 0;font:13px/1.4 Arial,sans-serif;">
+                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=What+If+You+Moved+to+Vietnam%3F+%E2%80%94+March+Webinar+with+Joy+Marie&amp;dates=20270303T000000Z%2F20270303T011500Z&amp;ctz=Asia%2FHo_Chi_Minh&amp;details=Register+on+Zoom+to+receive+your+personal+joining+link.+Zoom+registration%3A+https%3A%2F%2Fus06web.zoom.us%2Fmeeting%2Fregister%2F3Wujv72JSIuayUX4_SriNw%0AAlready+registered%3F+Use+the+personal+joining+link+from+your+Zoom+confirmation+email.&amp;location=Online+via+Zoom" target="_blank" style="text-decoration:underline;font-weight:700;color:#9b2930;; mso-style-textfill-fill-color: #9b2930;"><!--[if mso]><font color="#9b2930"><![endif]-->Add to Google Calendar<!--[if mso]></font><![endif]--></a>
+              </p>
+              <p
+                style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:12px 0 0;text-align:center;font:12px/1.55 Arial,sans-serif;color:#725650;">
+                If Zoom asks you to register, complete that step. Already registered? Use your personal joining link
+                from your Zoom confirmation email.</p>
+              <p
+                style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:19px 0 0;color:#624348;font:15px/1.55 Arial,sans-serif;">
+                See you soon!</p>
+              <p
+                style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:8px 0 0;color:#91232a;font:italic 700 21px/1.2 Georgia,'Times New Roman',serif;">
+                Joy Marie</p>
+            </td>
+          </tr>
+          <!-- Moving flight route — static fallback remains visible -->
+          <tr>
+            <td class="vn-route" bgcolor="#fffbf3"
+              style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;padding:0 20px 16px;background-color:#fffbf3;">
+              <div
+                style="position:relative;height:30px;width:100%;max-width:100%;min-width:0;margin:0;overflow:hidden;box-sizing:border-box;">
+                <div style="position:absolute;left:8px;right:8px;top:14px;border-top:2px dashed #d8aa4d;"></div>
+                <span style="position:absolute;left:8px;top:9px;width:9px;height:9px;border:2px solid #b42c33;border-radius:50%;background:#fffbf3;transform:translateX(-50%);"></span>
+                <span style="position:absolute;left:calc(100% - 8px);top:9px;width:9px;height:9px;border:2px solid #b42c33;border-radius:50%;background:#fffbf3;transform:translateX(-50%);"></span>
+                <span class="vn-plane" style="position:absolute;left:50%;top:3px;font:23px/1 Arial,sans-serif;color:#a51f2b;transform:translateX(-50%) rotate(15deg);">✈</span>
+              </div>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"
+                style="width:100%;max-width:100%;min-width:0;box-sizing:border-box;table-layout:fixed;">
+                <tr>
+                  <td
+                    style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;font:700 10px/1.2 Arial,sans-serif;color:#a6643f;letter-spacing:.7px;">
+                    YOUR HOME</td>
+                  <td align="right"
+                    style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;font:700 10px/1.2 Arial,sans-serif;color:#a6643f;letter-spacing:.7px;">
+                    VIETNAM</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td align="center" bgcolor="#f3e7d2"
+              style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;background:#f3e7d2;border-top:1px solid #e2c990;padding:17px 24px;color:#82645a;font:11px/1.6 Arial,sans-serif;">
+              <p
+                style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:0; mso-line-height-rule: exactly;">
+                You received this email because you registered for the Vietnam webinar with Joy Marie.</p>
+              <p
+                style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:6px 0 0; mso-line-height-rule: exactly;">
+                {{location.full_address}}</p>
+              <p
+                style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;margin:5px 0 0; mso-line-height-rule: exactly;">
+                <a href="{{email.unsubscribe_link}}" style="color:#8e242c;text-decoration:underline;; mso-style-textfill-fill-color: #8e242c;"><!--[if mso]><font color="#8e242c"><![endif]-->Unsubscribe<!--[if mso]></font><![endif]--></a>
+              </p>
+            <!--[if mso]><p style="margin:0;line-height:8px;mso-line-height-rule:exactly;font-size:8px;background:#f3e7d2;">&nbsp;</p><![endif]--></td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+
+</html>

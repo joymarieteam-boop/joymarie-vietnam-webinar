@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="color-scheme" content="light">
+  <meta name="supported-color-schemes" content="light">
+  <title>You&#x27;re in! Your March Vietnam webinar is confirmed 🇻🇳</title>
+  <!--
+SUBJECT: You're in! Your March Vietnam webinar is confirmed 🇻🇳
+PREHEADER: Your March webinar seat is confirmed. Get your personal Zoom joining link.
+SENDER: Joy Marie
+SEND: Immediately after webinar registration
+Paste this complete HTML into the GoHighLevel email code editor.
+The CTA opens the Zoom registration page, not a direct meeting link. Recipients should use the personalized join link from their Zoom confirmation.
+-->
+<style data-email-exported="true">
+@keyframes vn-fly {
+  0% {
+    left: 3%;
+    opacity: 0;
+  }
+
+  8% {
+    opacity: 1;
+  }
+
+  50% {
+    left: 50%;
+    opacity: 1;
+  }
+
+  92% {
+    opacity: 1;
+  }
+
+  100% {
+    left: 97%;
+    opacity: 0;
+  }
+}
+@keyframes vn-sway {
+  0%,
+100% {
+    transform: rotate(-7deg);
+  }
+
+  50% {
+    transform: rotate(7deg);
+  }
+}
+@keyframes vn-cta {
+  0%,
+100% {
+    box-shadow: 0 2px 8px #b8893240;
+  }
+
+  50% {
+    box-shadow: 0 2px 14px #d7a83965;
+  }
+}
+.vn-mail-root .vn-cta:hover {
+  background-color: #8d181f !important;
+}
+@media only screen and (max-width:640px) {
+  .vn-mail-root .vn-email {
+    border-radius: 0 !important;
+  }
+
+  .vn-mail-root .vn-body {
+    padding: 24px 20px !important;
+  }
+
+  .vn-mail-root .vn-main-title {
+    font-size: 35px !important;
+  }
+
+  .vn-mail-root .vn-route {
+    padding: 0 18px 13px !important;
+  }
+}
+@media only screen and (max-width:360px) {
+  .vn-mail-root .vn-body {
+    padding: 20px 14px !important;
+  }
+
+  .vn-mail-root .vn-main-title {
+    font-size: 30px !important;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .vn-mail-root .vn-plane,
+.vn-mail-root .vn-lantern,
+.vn-mail-root .vn-cta {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .vn-mail-root .vn-plane {
+    left: 50% !important;
+    opacity: 1 !important;
+  }
+}
+</style>
+<style data-email-responsive="true">
+@media only screen and (max-width: 480px) {
+  .email-col {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+}
+</style>
+<!-- outlook-fixes-applied --></head>
+<body style="margin:0;padding:0;background-color:#f2eade;color:#4c2424;font-family:Arial,Helvetica,sans-serif;">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;font-size:1px;line-height:1px;mso-hide:all;">
+  Your March webinar seat is confirmed. Get your personal Zoom joining link.&nbsp;‌&nbsp;‌
+</div>
+<table class="vn-mail-root" role="presentation" border="0" width="100%" cellspacing="0" cellpadding="0" bgcolor="#f2eade" style="-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; table-layout: fixed; box-sizing: border-box; margin: 0; padding: 0; background: #f2eade; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; width: 100%!important; max-width: 100%!important; min-width: 0!important;">
+  <tbody>
+    <tr>
+      <td class="vn-wrap" align="center" style="-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; padding: 0; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box;" width="100%">
+        <table role="presentation" class="vn-email" align="center" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#fffbf3" style="-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; box-sizing: border-box; background: #fffbf3; border-radius: 12px; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; table-layout: fixed !important; width: 100%!important; max-width: 620px!important; min-width: 0!important; margin: 0 auto!important;">
+          <!-- RESPONSIVE POSTER: normal-flow typography, container-relative sizing, and static Outlook fallback -->
+          <tbody>
+            <tr>
+              <td align="center" bgcolor="#c5d8df" background="https://files.leadconnectorhq.com/file/6b2c849439728eea0461b69e/51e69fda3c39b6f64f14c40e3eded8c2.jpg" style="-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; padding: 0; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; background-color: #c5d8df; background-image: url('https://files.leadconnectorhq.com/file/6b2c849439728eea0461b69e/51e69fda3c39b6f64f14c40e3eded8c2.jpg'); background-position: center 40%; background-size: cover;" width="100%">
+                <!--[if mso]>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:620px;table-layout:fixed;"><tr><td style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;"><img src="https://files.leadconnectorhq.com/file/6b2c849439728eea0461b69e/51e69fda3c39b6f64f14c40e3eded8c2.jpg" width="100%" alt="Vietnam · Art &amp; culture" style="display:block;width:100%;max-width:620px;height:auto;"></td></tr><tr><td bgcolor="#f9d166" style="min-width:0;box-sizing:border-box;overflow-wrap:anywhere;word-wrap:break-word;word-break:break-word;padding:20px;text-align:center;font:bold 27px Arial,sans-serif;color:#752025;">What If You Moved to Vietnam?</td></tr></table>
+<![endif]-->
+                <!--[if !mso]><!-->
+                <div class="vn-hero-stage" style="overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; display: block; position: relative; box-sizing: border-box; overflow: hidden; background-color: #c5d8df; background-image: url('https://files.leadconnectorhq.com/file/6b2c849439728eea0461b69e/51e69fda3c39b6f64f14c40e3eded8c2.jpg'); background-repeat: no-repeat; background-position: center 40%; background-size: cover; text-align: center; width: 100% !important; max-width: 100% !important; min-width: 0 !important;">
+                  <div style="box-sizing: border-box; min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; padding: 6% 2% 0; text-align: center;">
+                    <span style="display:inline-block;background-color:#b7212c;border:1px solid #f4ce66;padding:4px 6px;border-radius:50%;font:15px/1 Arial,sans-serif;color:#ffd85e;" aria-hidden="true">
+                      ★
+                    </span>
+                  </div>
+                  <div style="box-sizing: border-box; min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; padding: 12% 2% 0; text-align: center; position: relative; z-index: 1;">
+                    <p class="vn-kicker" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 0 0 8px; color: #79252b; font: 700 11px/1.25 Arial,sans-serif; letter-spacing: 1.7px; text-transform: uppercase; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word;">
+                      What if you moved to
+                    </p>
+                  </div>
+                  <h1 class="vn-hero-title" style="box-sizing: border-box; min-width: 0; max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-size: 42px; line-height: .96; margin: 0; font: 900 42px/.96 Arial,Helvetica,sans-serif; letter-spacing: -2px; color: #a5212c; text-shadow: 0 2px 1px #f9e3be50; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word;">
+                    VIETNAM?
+                  </h1>
+                  <div class="vn-photo-spacer" aria-hidden="true" style="box-sizing: border-box; min-width: 0; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; height: 0; padding-bottom: 52%; width: 100%; max-width: 100%;">
+                  </div>
+                  <div class="vn-deep-photo" aria-hidden="true" style="box-sizing: border-box; min-width: 0; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; display: none; position: absolute; z-index: 2; top: 0; left: 0; right: 0; bottom: 0; width: 100%; max-width: 100%; background-image: url('https://files.leadconnectorhq.com/file/6b2c849439728eea0461b69e/51e69fda3c39b6f64f14c40e3eded8c2.jpg'); background-repeat: no-repeat; background-position: center 40%; background-size: 100% auto; pointer-events: none;">
+                  </div>
+                  <div style="box-sizing: border-box; min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; position: relative; z-index: 3; padding: 18px 13px 13px; background-image: linear-gradient(transparent,rgba(40,19,16,.85)); text-align: right;">
+                    <span style="font:700 10px/1.2 Arial,sans-serif;color:#fff9e8;letter-spacing:1.2px;text-transform:uppercase;">
+                      Vietnam · Art &amp; culture
+                    </span>
+                  </div>
+                </div>
+                <!--<![endif]-->
+              </td>
+            </tr>
+            <!-- Brand ribbon -->
+            <tr>
+              <td align="center" bgcolor="#a51f2b" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; padding: 15px 16px; background-color: #a51f2b; background-image: linear-gradient(100deg,#8d1722,#bd3034); border-top: 3px solid #f0bf50; color: #fff0b7; font: 700 19px/1.35 Georgia,'Times New Roman',serif;">
+                Everything you need to make the move.
+              </td>
+            </tr>
+            <!-- CONFIRMATION CONTENT -->
+            <tr>
+              <td class="vn-body" bgcolor="#fffbf3" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; padding: 25px 20px 22px; background-color: #fffbf3;">
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; table-layout: fixed;">
+                  <tbody>
+                    <tr>
+                      <td align="left" valign="top" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word;">
+                        <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 0 0 7px; color: #a82a30; font: 700 10px/1.4 Arial,sans-serif; letter-spacing: 1.8px; text-transform: uppercase;">
+                          Webinar confirmed
+                        </p>
+                        <h2 class="vn-main-title" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 0; color: #8e202a; font: 700 34px/1.1 Georgia,'Times New Roman',serif; letter-spacing: -1.5px;">
+                          You're
+                          <i style="font-weight:400;color:#b82c35;">
+                            in!
+                          </i>
+                        </h2>
+                      </td>
+                      <td width="72" align="right" valign="top" aria-hidden="true" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word;">
+                        <table role="presentation" border="0" cellspacing="0" cellpadding="0" width="70" style="box-sizing: border-box; min-width: 0; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 70px; max-width: 100%; table-layout: fixed;">
+                          <tbody>
+                            <tr>
+                              <td align="center" valign="top" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word;">
+                                <span class="vn-lantern" style="animation: vn-sway 4.4s ease-in-out infinite; transform-origin: top center; display: inline-block;">
+                                  <span style="display:block;width:1px;height:7px;background:#b27f36;margin:0 auto;">
+                                  </span>
+                                  <span style="display:block;width:23px;height:29px;border:1px solid #c38532;border-radius:44%;background-color:#cb303b;background-image:radial-gradient(ellipse at 30% 30%,#ffb466,#c72c38 65%,#8c1926);box-shadow:0 0 7px #d99f4855;">
+                                  </span>
+                                  <span style="display:block;width:8px;height:8px;margin:0 auto;background:#c79030;">
+                                  </span>
+                                </span>
+                              </td>
+                              <td align="center" valign="top" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word;">
+                                <span class="vn-lantern second" style="animation: vn-sway 4.4s ease-in-out infinite; transform-origin: top center; animation-delay: -1.6s; animation-duration: 5.2s; display: inline-block;">
+                                  <span style="display:block;width:1px;height:15px;background:#b27f36;margin:0 auto;">
+                                  </span>
+                                  <span style="display:block;width:25px;height:31px;border:1px solid #c38532;border-radius:44%;background-color:#edbd4d;background-image:radial-gradient(ellipse at 30% 30%,#ffe6a0,#ecac35 65%,#b06b20);box-shadow:0 0 7px #d99f4855;">
+                                  </span>
+                                  <span style="display:block;width:8px;height:9px;margin:0 auto;background:#c79030;">
+                                  </span>
+                                </span>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 13px 0 19px; color: #624348; font: 15px/1.65 Arial,Helvetica,sans-serif;">
+                  Hi {{contact.first_name}}, your March webinar seat is confirmed! I’m excited to share my personal experience
+                of life in Vietnam. Register on Zoom to receive your joining link.
+                </p>
+                <!-- Webinar ticket -->
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" bgcolor="#f8edcf" style="overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; table-layout: fixed; width: 100%; border: 1px solid #d8b35a; background: #f8edcf; border-radius: 8px;">
+                  <tbody>
+                    <tr>
+                      <td style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; padding: 13px 16px 11px;">
+                        <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 0; color: #9b2930; font: 700 10px/1.3 Arial,sans-serif; text-transform: uppercase; letter-spacing: 1.3px;">
+                          Your webinar date &amp; time
+                        </p>
+                        <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 7px 0 2px; color: #5f2026; font: 700 17px/1.35 Arial,sans-serif;">
+                          Wednesday, March 3, 2027 at 7:00 AM (Vietnam time)
+                        </p>
+                        <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 0; color: #725650; font: 12px/1.5 Arial,sans-serif;">
+                          Tuesday, March 2, 2027 · 4:00 PM PST / 7:00 PM EST
+                        </p>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; border-top: 1px dashed #ceaa58; padding: 11px 16px 12px;">
+                        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; table-layout: fixed;">
+                          <tbody>
+                            <tr>
+                              <td width="50%" valign="top" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; padding-right: 7px;">
+                                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 0; font: 700 10px/1.4 Arial,sans-serif; color: #94634b; letter-spacing: .7px; text-transform: uppercase;">
+                                  Format
+                                </p>
+                                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 4px 0 0; font: 700 17px/1.2 Arial,sans-serif; color: #8e242c;">
+                                  Live on Zoom
+                                </p>
+                              </td>
+                              <td width="50%" valign="top" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; padding-left: 13px; border-left: 1px solid #dcc488;">
+                                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 0; font: 700 10px/1.4 Arial,sans-serif; color: #94634b; letter-spacing: .7px; text-transform: uppercase;">
+                                  Admission
+                                </p>
+                                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 4px 0 0; font: 700 17px/1.2 Arial,sans-serif; color: #8e242c;">
+                                  Free
+                                </p>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <!-- Primary action -->
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; table-layout: fixed; width: 100%; margin-top: 17px;">
+                  <tbody>
+                    <tr>
+                      <td class="vn-cta" align="center" bgcolor="#a51f2b" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; animation: vn-cta 4.5s ease-in-out infinite; transition: background-color .2s; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; background-color: #a51f2b; border-radius: 6px; mso-padding-alt: 15px 20px;">
+                        <a href="https://us06web.zoom.us/meeting/register/3Wujv72JSIuayUX4_SriNw" target="_blank" style="box-sizing: border-box; min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; display: block; padding: 15px 17px; font: 700 15px/1.3 Arial,sans-serif; color: #fff7df; text-decoration: none;; mso-style-textfill-fill-color: #fff7df;"><!--[if mso]><font color="#fff7df"><![endif]-->
+                          REGISTER ON ZOOM &nbsp; →
+                        <!--[if mso]></font><![endif]--></a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; text-align: center; margin: 11px 0 0; font: 13px/1.4 Arial,sans-serif;">
+                  <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=What+If+You+Moved+to+Vietnam%3F+%E2%80%94+March+Webinar+with+Joy+Marie&amp;dates=20270303T000000Z%2F20270303T011500Z&amp;ctz=Asia%2FHo_Chi_Minh&amp;details=Register+on+Zoom+to+receive+your+personal+joining+link.+Zoom+registration%3A+https%3A%2F%2Fus06web.zoom.us%2Fmeeting%2Fregister%2F3Wujv72JSIuayUX4_SriNw%0AAlready+registered%3F+Use+the+personal+joining+link+from+your+Zoom+confirmation+email.&amp;location=Online+via+Zoom" target="_blank" style="box-sizing: border-box; min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; text-decoration: underline; font-weight: 700; color: #9b2930;; mso-style-textfill-fill-color: #9b2930;"><!--[if mso]><font color="#9b2930"><![endif]-->
+                    Add to Google Calendar
+                  <!--[if mso]></font><![endif]--></a>
+                </p>
+                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 12px 0 0; text-align: center; font: 12px/1.55 Arial,sans-serif; color: #725650;">
+                  If Zoom asks you to register, complete that step. Already registered? Use your personal joining link
+                from your Zoom confirmation email.
+                </p>
+                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 19px 0 0; color: #624348; font: 15px/1.55 Arial,sans-serif;">
+                  Bring your questions. See you soon!
+                </p>
+                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 8px 0 0; color: #91232a; font: italic 700 21px/1.2 Georgia,'Times New Roman',serif;">
+                  Joy Marie
+                </p>
+              </td>
+            </tr>
+            <!-- Moving flight route — static fallback remains visible -->
+            <tr>
+              <td class="vn-route" bgcolor="#fffbf3" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; padding: 0 20px 16px; background-color: #fffbf3;">
+                <div style="overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; position: relative; height: 30px; width: 100%; max-width: 100%; min-width: 0; margin: 0; overflow: hidden; box-sizing: border-box;">
+                  <div style="box-sizing: border-box; min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; position: absolute; left: 8px; right: 8px; top: 14px; border-top: 2px dashed #d8aa4d;">
+                  </div>
+                  <span style="position:absolute;left:8px;top:9px;width:9px;height:9px;border:2px solid #b42c33;border-radius:50%;background:#fffbf3;transform:translateX(-50%);">
+                  </span>
+                  <span style="position:absolute;left:calc(100% - 8px);top:9px;width:9px;height:9px;border:2px solid #b42c33;border-radius:50%;background:#fffbf3;transform:translateX(-50%);">
+                  </span>
+                  <span class="vn-plane" style="animation: vn-fly 7s linear infinite; position: absolute; left: 50%; top: 3px; font: 23px/1 Arial,sans-serif; color: #a51f2b; transform: translateX(-50%) rotate(15deg);">
+                    ✈
+                  </span>
+                </div>
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; table-layout: fixed;">
+                  <tbody>
+                    <tr>
+                      <td style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; font: 700 10px/1.2 Arial,sans-serif; color: #a6643f; letter-spacing: .7px;">
+                        YOUR HOME
+                      </td>
+                      <td align="right" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; font: 700 10px/1.2 Arial,sans-serif; color: #a6643f; letter-spacing: .7px;">
+                        VIETNAM
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td align="center" bgcolor="#f3e7d2" style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; background: #f3e7d2; border-top: 1px solid #e2c990; padding: 17px 24px; color: #82645a; font: 11px/1.6 Arial,sans-serif;">
+                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 0; mso-line-height-rule: exactly;">
+                  You received this email because you registered for the Vietnam webinar with Joy Marie.
+                </p>
+                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 6px 0 0; mso-line-height-rule: exactly;">
+                  {{location.full_address}}
+                </p>
+                <p style="max-width: 100%; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; min-width: 0; box-sizing: border-box; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; margin: 5px 0 0; mso-line-height-rule: exactly;">
+                  <a href="{{email.unsubscribe_link}}" style="box-sizing: border-box; min-width: 0; max-width: 100%; overflow-wrap: anywhere; word-wrap: break-word; word-break: break-word; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; color: #8e242c; text-decoration: underline;; mso-style-textfill-fill-color: #8e242c;"><!--[if mso]><font color="#8e242c"><![endif]-->
+                    Unsubscribe
+                  <!--[if mso]></font><![endif]--></a>
+                </p>
+              <!--[if mso]><p style="margin:0;line-height:8px;mso-line-height-rule:exactly;font-size:8px;background:#f3e7d2;">&nbsp;</p><![endif]--></td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<div id="email-canvas-hover-overlay" style="position: absolute; pointer-events: none; outline: rgba(21, 94, 239, 0.45) solid 1.5px; outline-offset: -1px; border-radius: 6px; background: rgba(21, 94, 239, 0.04); z-index: 9997; display: block; box-sizing: border-box; transition: top 0.08s, left 0.08s, width 0.08s, height 0.08s; top: 164.167px; left: 0px; width: 370px; height: 199.833px;">
+</div>
+</body>
+</html>
